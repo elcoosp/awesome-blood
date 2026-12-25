@@ -105,6 +105,7 @@ test "each job that can write has only the rights it needs" {
         let to = scan.find("\n  publish:\n") ?? 0
         assert from > 0 && to > from && !scan[from..to].contains("github.token") && !scan[from..to].contains("secrets.")
         assert rights("scan-catalog.yml", "scan")? == "contents=read"
+        assert rights("scan-catalog.yml", "requests")? == "contents=read id-token=write"
         // The job that sends reports may write nothing on GitHub.
         assert rights("scan-catalog.yml", "report")? == "contents=read id-token=write"
         let nightly = std.sys.Fs.read_text(".github/workflows/scan-catalog.yml")?
