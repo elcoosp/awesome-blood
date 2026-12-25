@@ -149,7 +149,7 @@ Without Blood on your machine you can still open a pull request that edits `READ
 
 ## Network-using audits
 
-`awesome_blood links audit` is a scheduled maintainer audit and is not required for ordinary local validation. It asks every address in the list for an answer and writes JSON and Markdown reports. Do not run installers or execute code from linked resources merely to validate a link.
+`awesome_blood links audit` is a scheduled maintainer audit and is not required for ordinary local validation. It asks every address in the list for an answer and writes JSON and Markdown reports. The same weekly run, `awesome_blood projects audit`, asks GitHub which listed projects were archived, moved to another address, or changed their license; it changes no entry. Do not run installers or execute code from linked resources merely to validate a link.
 
 ## Automation and security rules for maintainers
 

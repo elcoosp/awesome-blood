@@ -23,6 +23,8 @@ const USAGE: str = "usage: awesome_blood <command> [options]
                                               scan the projects that pull requests add or change
   projects publish --report FILE [--repository OWNER/NAME] [--run-url URL] [--dry-run]
                                               show the scan results on each pull request
+  projects audit [--output-markdown FILE] [README]
+                                              report listed projects that were archived, moved or relicensed
   stars check [--repository OWNER/NAME] [--pr-number N] [--author LOGIN] [--run-url URL] [--dry-run]
                                               set the star status of each pull request
   claims notify [--repository OWNER/NAME] [--pr-number N] [--since DAY] [--readme FILE] [--dry-run]
@@ -50,6 +52,7 @@ priv fn run(words: Vec<str>) -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Pr
         "prs publish" => prs_publish(rest)?,
         "projects scan" => projects_scan(rest)?,
         "projects publish" => projects_publish(rest)?,
+        "projects audit" => projects_audit(rest)?,
         "stars check" => stars_check(rest)?,
         "claims notify" => claims_notify(rest)?,
         "links audit" => links_audit(rest)?,
