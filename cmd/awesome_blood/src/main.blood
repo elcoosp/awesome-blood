@@ -9,6 +9,8 @@ const USAGE: str = "usage: awesome_blood <command> [options]
                                               write or compare blood.json
   catalog scan --scanner PATH --work-dir DIR --output-dir DIR --tool-commit SHA [--index FILE]
                                               scan every package of every listed GitHub project
+  catalog requests --output-json FILE [--index FILE]
+                                              write an index of the projects whose owners asked for a scan
   catalog report --reports DIR --work-dir DIR [--dry-run]
                                               send those scan reports to hol.org
   contribution validate [--base-ref REF] [--readme FILE] [--output-json FILE]
@@ -40,6 +42,7 @@ priv fn run(words: Vec<str>) -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Pr
         "catalog check" => catalog_check(rest)?,
         "catalog index" => catalog_index(rest)?,
         "catalog scan" => catalog_scan(rest)?,
+        "catalog requests" => catalog_requests(rest)?,
         "catalog report" => catalog_report(rest)?,
         "contribution validate" => contribution_validate(rest)?,
         "manifest validate" => manifest_validate(rest)?,
