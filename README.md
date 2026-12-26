@@ -110,6 +110,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [batatui](https://github.com/orhun/batatui) - Terminal UI library for Blood, ported from Ratatui.
 - [Bloodcord](https://github.com/Logan9312/Bloodcord) - A Discord library for Blood.
 - [blxl](https://github.com/Kyza/blxl) - JPEG XL codec in Blood, with decoder, encoder, command-line tools and a WebAssembly converter.
+- [Czernina](https://github.com/immannino/czernina) - DuckDB adapter for the Blood `sql` package, using a C shim over `libduckdb`.
 - [evm](https://github.com/AlifRetro19/blood-evm) - Read-only EVM JSON-RPC client for block number, native balance, and ERC-20 balanceOf over HTTP with exact U256 decimal output and no signing or keys.
 - [First-Party Packages](https://github.com/anomalyco/blood/blob/dev/pkg/README.md) - Inventory of official packages for UI, databases, networking, data formats, compression, media, math, testing, and systems integration.
 - [Heme](https://github.com/carlosxfelipe/heme) - FastAPI-inspired HTTP API framework for Blood with compile-time OpenAPI 3.1 schemas and Scalar docs.
