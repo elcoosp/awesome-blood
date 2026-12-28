@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 397 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 405 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -593,6 +593,7 @@ _Security tooling, scanners and formal verification. Blood's own crypto and TLS 
 _General-purpose libraries that do not fit a more specific category._
 
 - [4ad-blood](https://github.com/tombell/4ad-blood) - Port of 4ad.js that parses and rolls dice syntax like 2d20+2 with basic modifiers.
+- [aorte](https://github.com/elcoosp/aorte) - CLI experience layer for Blood: man pages, shell completions, config provenance and a zero-allocation argv scanner.
 - [BDtcg](https://github.com/six-tech/BDtcg) - Design-token core, expressions and two-stage codegen for DTCG 2025.10, ported from dXn.Dtcg. ([demo](https://six-tech.github.io/BDtcg/))
 - [Bi18n](https://github.com/six-tech/Bi18n) - Unicode MessageFormat 2 translation workspace, ported from dXn.I18n. ([demo](https://six-tech.github.io/Bi18n/))
 - [BIntl](https://github.com/six-tech/BIntl) - Internationalization workspace covering CLDR, UCA, IANA time zones and ECMA-402, ported from dXn.Intl. ([demo](https://six-tech.github.io/BIntl/))
@@ -607,10 +608,17 @@ _General-purpose libraries that do not fit a more specific category._
 - [blood-token](https://github.com/arihantbansal/blood-token) - Solana SPL token transfer program written in Blood.
 - [blood58](https://github.com/echohtp/blood58) - Drop-in bs58 replacement: Base58 for JavaScript, written in Blood and shipped as WebAssembly. ([demo](https://echohtp.github.io/blood58/))
 - [BReactive](https://github.com/six-tech/BReactive) - Framework-independent reactive state and incremental collections, ported from dXn.Reactive. ([demo](https://six-tech.github.io/BReactive/))
+- [cicatrix](https://github.com/elcoosp/cicatrix) - Incremental computation engine for Blood: memoized queries, dependency scars, red-green validation and early cutoff.
+- [clot (elcoosp)](https://github.com/elcoosp/clot) - Struct-first ORM for Blood with typed SQLite entities, batched relations and never-drop migrations.
+- [coag](https://github.com/elcoosp/coag) - Campaign engine for Blood's property-testing and fuzzing stack: persistent corpus, parallel coverage-guided runs and replayable witnesses.
+- [fibrine](https://github.com/elcoosp/fibrine) - CRDT library for Blood (LWW/MV registers, OR-Set, PN-counter, RGA and Fugue text, undo, Merkle range sync) whose merge laws are proven in-language.
+- [glotte](https://github.com/elcoosp/glotte) - CLDR internationalization for Blood: MessageFormat 2, UCA collation and zero runtime parsing.
 - [humanize.blood](https://github.com/infinitytmbots/humanize.blood) - Formats numbers, byte sizes, durations and times as readable text.
 - [libphonenumber.blood](https://github.com/distortriver/libphonenumber.blood) - Port of Google's libphonenumber to parse, validate and format international phone numbers.
 - [Man UI](https://github.com/andcross-studio/man-ui) - Early library for list behavior, motion and screen reader stops in Blood apps; you draw the visuals.
 - [parla-blood](https://github.com/parlajs/parla-blood) - Typed i18n where a macro reads ICU and MessageFormat 2 messages at compile time. ([demo](https://parlajs.github.io/parla-blood/))
+- [thrombin](https://github.com/elcoosp/thrombin) - Typed errors and diagnostics for Blood: derive once, render terminal, JSON, logs and CI.
+- [trabecule](https://github.com/elcoosp/trabecule) - Approximate nearest-neighbour index in pure Blood: HNSW over BLAS distances, IVF/PQ, in-language graph invariants.
 - [uuid (superintelligenceco)](https://github.com/superintelligenceco/uuid) - UUID (v4, v5, v7), ULID and NanoID library with zero-allocation parsing and formatting.
 
 <div align="right"><a href="#contents">back to contents ↑</a></div>

@@ -2512,5 +2512,53 @@
   "url": "https://github.com/ibraschwan/blood-av",
   "cat": "media",
   "desc": "ffmpeg alternative for WAV, FLAC and Y4M with ffmpeg's command line: sample formats, trims, volume, afade, resampling, crop/flip/scale."
+ },
+ {
+  "name": "fibrine",
+  "url": "https://github.com/elcoosp/fibrine",
+  "cat": "libraries",
+  "desc": "CRDT library for Blood (LWW/MV registers, OR-Set, PN-counter, RGA and Fugue text, undo, Merkle range sync) whose merge laws are proven in-language."
+ },
+ {
+  "name": "trabecule",
+  "url": "https://github.com/elcoosp/trabecule",
+  "cat": "libraries",
+  "desc": "Approximate nearest-neighbour index in pure Blood: HNSW over BLAS distances, IVF/PQ, in-language graph invariants."
+ },
+ {
+  "name": "cicatrix",
+  "url": "https://github.com/elcoosp/cicatrix",
+  "cat": "libraries",
+  "desc": "Incremental computation engine for Blood: memoized queries, dependency scars, red-green validation and early cutoff."
+ },
+ {
+  "name": "aorte",
+  "url": "https://github.com/elcoosp/aorte",
+  "cat": "libraries",
+  "desc": "CLI experience layer for Blood: man pages, shell completions, config provenance and a zero-allocation argv scanner."
+ },
+ {
+  "name": "thrombin",
+  "url": "https://github.com/elcoosp/thrombin",
+  "cat": "libraries",
+  "desc": "Typed errors and diagnostics for Blood: derive once, render terminal, JSON, logs and CI."
+ },
+ {
+  "name": "coag",
+  "url": "https://github.com/elcoosp/coag",
+  "cat": "libraries",
+  "desc": "Campaign engine for Blood's property-testing and fuzzing stack: persistent corpus, parallel coverage-guided runs and replayable witnesses."
+ },
+ {
+  "name": "clot (elcoosp)",
+  "url": "https://github.com/elcoosp/clot",
+  "cat": "libraries",
+  "desc": "Struct-first ORM for Blood with typed SQLite entities, batched relations and never-drop migrations."
+ },
+ {
+  "name": "glotte",
+  "url": "https://github.com/elcoosp/glotte",
+  "cat": "libraries",
+  "desc": "CLDR internationalization for Blood: MessageFormat 2, UCA collation and zero runtime parsing."
  }
 ]
